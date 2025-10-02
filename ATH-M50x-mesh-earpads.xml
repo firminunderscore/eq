@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<VBAudioVoicemeeterBUSEQConfig>
+<VoiceMeeterBUSEQ>
+	<Bus index='1' channel='1' cell='1' EQon='1' EQtype='5' dblevel='1.13' freq='55.62' Q='0.30' />
+	<Bus index='1' channel='1' cell='2' EQon='1' EQtype='0' dblevel='-5.83' freq='155.84' Q='0.79' />
+	<Bus index='1' channel='1' cell='3' EQon='1' EQtype='0' dblevel='5.13' freq='331.46' Q='1.41' />
+	<Bus index='1' channel='1' cell='4' EQon='1' EQtype='0' dblevel='-0.78' freq='675.23' Q='1.78' />
+	<Bus index='1' channel='1' cell='5' EQon='1' EQtype='0' dblevel='3.75' freq='8432.00' Q='1.13' />
+	<Bus index='1' channel='1' cell='6' EQon='1' EQtype='6' dblevel='-6.96' freq='10000.00' Q='0.70' />
+	<Bus index='1' channel='2' cell='1' EQon='1' EQtype='5' dblevel='1.13' freq='55.62' Q='0.30' />
+	<Bus index='1' channel='2' cell='2' EQon='1' EQtype='0' dblevel='-5.83' freq='155.84' Q='0.79' />
+	<Bus index='1' channel='2' cell='3' EQon='1' EQtype='0' dblevel='5.13' freq='331.46' Q='1.41' />
+	<Bus index='1' channel='2' cell='4' EQon='1' EQtype='0' dblevel='-0.78' freq='675.23' Q='1.78' />
+	<Bus index='1' channel='2' cell='5' EQon='1' EQtype='0' dblevel='3.75' freq='8432.00' Q='1.13' />
+	<Bus index='1' channel='2' cell='6' EQon='1' EQtype='6' dblevel='-6.96' freq='10000.00' Q='0.70' />
+	<Bus index='1' channel='3' cell='1' EQon='1' EQtype='5' dblevel='1.13' freq='55.62' Q='0.30' />
+	<Bus index='1' channel='3' cell='2' EQon='1' EQtype='0' dblevel='-5.83' freq='155.84' Q='0.79' />
+	<Bus index='1' channel='3' cell='3' EQon='1' EQtype='0' dblevel='5.13' freq='331.46' Q='1.41' />
+	<Bus index='1' channel='3' cell='4' EQon='1' EQtype='0' dblevel='-0.78' freq='675.23' Q='1.78' />
+	<Bus index='1' channel='3' cell='5' EQon='1' EQtype='0' dblevel='3.75' freq='8432.00' Q='1.13' />
+	<Bus index='1' channel='3' cell='6' EQon='1' EQtype='6' dblevel='-6.96' freq='10000.00' Q='0.70' />
+	<Bus index='1' channel='4' cell='1' EQon='1' EQtype='5' dblevel='1.13' freq='55.62' Q='0.30' />
+	<Bus index='1' channel='4' cell='2' EQon='1' EQtype='0' dblevel='-5.83' freq='155.84' Q='0.79' />
+	<Bus index='1' channel='4' cell='3' EQon='1' EQtype='0' dblevel='5.13' freq='331.46' Q='1.41' />
+	<Bus index='1' channel='4' cell='4' EQon='1' EQtype='0' dblevel='-0.78' freq='675.23' Q='1.78' />
+	<Bus index='1' channel='4' cell='5' EQon='1' EQtype='0' dblevel='3.75' freq='8432.00' Q='1.13' />
+	<Bus index='1' channel='4' cell='6' EQon='1' EQtype='6' dblevel='-6.96' freq='10000.00' Q='0.70' />
+	<Bus index='1' channel='5' cell='1' EQon='1' EQtype='5' dblevel='1.13' freq='55.62' Q='0.30' />
+	<Bus index='1' channel='5' cell='2' EQon='1' EQtype='0' dblevel='-5.83' freq='155.84' Q='0.79' />
+	<Bus index='1' channel='5' cell='3' EQon='1' EQtype='0' dblevel='5.13' freq='331.46' Q='1.41' />
+	<Bus index='1' channel='5' cell='4' EQon='1' EQtype='0' dblevel='-0.78' freq='675.23' Q='1.78' />
+	<Bus index='1' channel='5' cell='5' EQon='1' EQtype='0' dblevel='3.75' freq='8432.00' Q='1.13' />
+	<Bus index='1' channel='5' cell='6' EQon='1' EQtype='6' dblevel='-6.96' freq='10000.00' Q='0.70' />
+	<Bus index='1' channel='6' cell='1' EQon='1' EQtype='5' dblevel='1.13' freq='55.62' Q='0.30' />
+	<Bus index='1' channel='6' cell='2' EQon='1' EQtype='0' dblevel='-5.83' freq='155.84' Q='0.79' />
+	<Bus index='1' channel='6' cell='3' EQon='1' EQtype='0' dblevel='5.13' freq='331.46' Q='1.41' />
+	<Bus index='1' channel='6' cell='4' EQon='1' EQtype='0' dblevel='-0.78' freq='675.23' Q='1.78' />
+	<Bus index='1' channel='6' cell='5' EQon='1' EQtype='0' dblevel='3.75' freq='8432.00' Q='1.13' />
+	<Bus index='1' channel='6' cell='6' EQon='1' EQtype='6' dblevel='-6.96' freq='10000.00' Q='0.70' />
+	<Bus index='1' channel='7' cell='1' EQon='1' EQtype='5' dblevel='1.13' freq='55.62' Q='0.30' />
+	<Bus index='1' channel='7' cell='2' EQon='1' EQtype='0' dblevel='-5.83' freq='155.84' Q='0.79' />
+	<Bus index='1' channel='7' cell='3' EQon='1' EQtype='0' dblevel='5.13' freq='331.46' Q='1.41' />
+	<Bus index='1' channel='7' cell='4' EQon='1' EQtype='0' dblevel='-0.78' freq='675.23' Q='1.78' />
+	<Bus index='1' channel='7' cell='5' EQon='1' EQtype='0' dblevel='3.75' freq='8432.00' Q='1.13' />
+	<Bus index='1' channel='7' cell='6' EQon='1' EQtype='6' dblevel='-6.96' freq='10000.00' Q='0.70' />
+	<Bus index='1' channel='8' cell='1' EQon='1' EQtype='5' dblevel='1.13' freq='55.62' Q='0.30' />
+	<Bus index='1' channel='8' cell='2' EQon='1' EQtype='0' dblevel='-5.83' freq='155.84' Q='0.79' />
+	<Bus index='1' channel='8' cell='3' EQon='1' EQtype='0' dblevel='5.13' freq='331.46' Q='1.41' />
+	<Bus index='1' channel='8' cell='4' EQon='1' EQtype='0' dblevel='-0.78' freq='675.23' Q='1.78' />
+	<Bus index='1' channel='8' cell='5' EQon='1' EQtype='0' dblevel='3.75' freq='8432.00' Q='1.13' />
+	<Bus index='1' channel='8' cell='6' EQon='1' EQtype='6' dblevel='-6.96' freq='10000.00' Q='0.70' />
+</VoiceMeeterBUSEQ>
+</VBAudioVoicemeeterBUSEQConfig>
